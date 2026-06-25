@@ -1,0 +1,6 @@
+SELECT COUNT(*) FROM DimProducts;
+SELECT COUNT(*) FROM DimCustomers;
+SELECT COUNT(*) FROM DimEmployees;
+SELECT COUNT(*) FROM DimSuppliers;
+SELECT COUNT(*) FROM DimTime;
+SELECT COUNT(*) FROM FactOrders;

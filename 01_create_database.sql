@@ -1,0 +1,5 @@
+DROP DATABASE IF EXISTS DW_Northwind;
+
+CREATE DATABASE DW_Northwind;
+
+USE DW_Northwind;
